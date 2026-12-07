@@ -1,4 +1,3 @@
---!strict
 -- LabLayout (ModuleScript) -> ReplicatedStorage/LabLayout
 -- Единый конфиг локации X-18 / X-16. Все размеры в studs.
 -- Оси: X — восток, Z — юг, Y — вверх. Верх пола на Y = 0.
